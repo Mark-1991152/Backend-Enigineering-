@@ -1,0 +1,20 @@
+{
+  "name": "backend-enigineering-",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "test": "node test/kthLargest.test.js && node test/lruCache.test.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mark-1991152/Backend-Enigineering-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mark-1991152/Backend-Enigineering-/issues"
+  },
+  "homepage": "https://github.com/Mark-1991152/Backend-Enigineering-#readme",
+  "description": ""
+}
