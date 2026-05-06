@@ -1,37 +1,29 @@
+# Nixplay Backend Engineer Coding Exam
+
 ## Overview
 
-This repository contains solutions for:
+This project contains solutions for:
 
 1. Kth Largest Element Finder using Quickselect
 2. LRU Cache with Expiration using Hash Map + Doubly Linked List
 
-No external npm packages are used.
+The project uses only built-in Node.js modules and does not require external npm packages.
 
 ---
 
-## Requirements
+# Requirements
 
-- Node.js 18+
+- Node.js 18 or higher
 
----
-
-## Install
+Check your Node version:
 
 ```bash
-npm install
+node -v
 ```
 
 ---
 
-## Run Tests
-
-```bash
-npm test
-```
-
----
-
-## Project Structure
+# Project Structure
 
 ```text
 src/
@@ -45,29 +37,84 @@ test/
 
 ---
 
-## Task 1: Kth Largest Element
+# Install
 
-Implemented using Quickselect algorithm.
+Clone the repository:
 
-### Complexity
+```bash
+git clone git@github.com:Mark-1991152/Backend-Enigineering-.git
+```
 
-- Average Time: O(n)
-- Worst Time: O(n²)
-- Space: O(n)
+Go into project folder:
+
+```bash
+cd nixplay-backend-coding-exam
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
 
 ---
 
-## Task 2: LRU Cache with Expiration
+# Run Tests
+
+Run all tests:
+
+```bash
+npm test
+```
+
+Expected output:
+
+```text
+All kthLargest tests passed.
+All LRU cache tests passed.
+```
+
+---
+
+# Run Individual Test Files
+
+Run kth largest tests:
+
+```bash
+node test/kthLargest.test.js
+```
+
+Run LRU cache tests:
+
+```bash
+node test/lruCache.test.js
+```
+
+---
+
+# Task 1: Kth Largest Element
+
+Implemented using the Quickselect algorithm.
+
+## Complexity
+
+- Average Time Complexity: O(n)
+- Worst Case Time Complexity: O(n²)
+- Space Complexity: O(n)
+
+---
+
+# Task 2: LRU Cache with Expiration
 
 Implemented using:
 
 - Hash Map
 - Doubly Linked List
 
-### Complexity
+## Complexity
 
 - get(): O(1) average
 - put(): O(1) average
-- Space: O(capacity)
+- Space Complexity: O(capacity)
 
 ---
